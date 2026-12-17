@@ -6,6 +6,8 @@ Proyecto de laboratorio del curso de Circuitos Eléctricos y Electrónicos.
 
 ![Esquema de conexiones](docs/esquema_conexiones.png)
 
+> 📘 **¿Eres del grupo y quieres entender el proyecto?** Empieza por la [documentación](docs/README.md): cómo funciona, componentes, conexiones, código explicado, cálculos y pendientes.
+
 ## Qué hace
 
 | Zona | Distancia `d` | LED | Texto en la OLED |
